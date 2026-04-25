@@ -1,0 +1,72 @@
+[
+    {
+        "query": "person",
+        "frame": "frames\\frame_00000.jpg",
+        "timestamp": "00:00",
+        "seconds": 0,
+        "score": 1.5286939144134521
+    },
+    {
+        "query": "person",
+        "frame": "frames\\frame_00724.jpg",
+        "timestamp": "12:04",
+        "seconds": 724,
+        "score": 1.5339655876159668
+    },
+    {
+        "query": "person",
+        "frame": "frames\\frame_00110.jpg",
+        "timestamp": "01:50",
+        "seconds": 110,
+        "score": 1.537346601486206
+    },
+    {
+        "query": "person",
+        "frame": "frames\\frame_00016.jpg",
+        "timestamp": "00:16",
+        "seconds": 16,
+        "score": 1.5400760173797607
+    },
+    {
+        "query": "person",
+        "frame": "frames\\frame_00492.jpg",
+        "timestamp": "08:12",
+        "seconds": 492,
+        "score": 1.5456786155700684
+    },
+    {
+        "query": "people talking",
+        "frame": "frames\\frame_00861.jpg",
+        "timestamp": "14:21",
+        "seconds": 861,
+        "score": 1.525808572769165
+    },
+    {
+        "query": "people talking",
+        "frame": "frames\\frame_00867.jpg",
+        "timestamp": "14:27",
+        "seconds": 867,
+        "score": 1.5327444076538086
+    },
+    {
+        "query": "people talking",
+        "frame": "frames\\frame_00862.jpg",
+        "timestamp": "14:22",
+        "seconds": 862,
+        "score": 1.5336520671844482
+    },
+    {
+        "query": "people talking",
+        "frame": "frames\\frame_00116.jpg",
+        "timestamp": "01:56",
+        "seconds": 116,
+        "score": 1.5364612340927124
+    },
+    {
+        "query": "people talking",
+        "frame": "frames\\frame_00080.jpg",
+        "timestamp": "01:20",
+        "seconds": 80,
+        "score": 1.5375573635101318
+    }
+]
